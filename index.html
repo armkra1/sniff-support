@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sniff — Gizlilik Politikası / Privacy Policy</title>
+<title>Nose — Gizlilik Politikası / Privacy Policy</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #f8f9fa; padding: 40px 20px; }
   .container { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
   h1 { font-size: 28px; color: #7c3aed; margin-bottom: 8px; }
   h2 { font-size: 20px; color: #1a1a2e; margin-top: 32px; margin-bottom: 12px; }
-  h3 { font-size: 16px; color: #7c3aed; margin-top: 24px; margin-bottom: 8px; }
   p, li { font-size: 15px; color: #374151; margin-bottom: 10px; }
   ul { padding-left: 20px; margin-bottom: 12px; }
   .date { font-size: 13px; color: #9ca3af; margin-bottom: 24px; }
@@ -22,69 +21,85 @@
 <body>
 <div class="container">
 
-<h1>Sniff — Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 25 Haziran 2025</p>
+<h1>Nose — Gizlilik Politikası</h1>
+<p class="date">Son güncelleme: 22 Kasım 2026</p>
 
-<p>Sniff ("Uygulama"), parfüm karışımlarınızı oluşturmanıza, analiz etmenize ve parfümeri eğitimi almanıza yardımcı olan bir mobil uygulamadır. Gizliliğinize saygı duyuyoruz.</p>
+<p>Nose ("Uygulama"), kendi parfüm reçetelerinizi oluşturmanıza, yapay zekâ destekli analiz almanıza ve parfümörlük eğitimi almanıza yardımcı olan bir mobil uygulamadır. Nose, bir Nosetonose markasıdır. Kişisel verileriniz 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve geçerli olduğu ölçüde AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında işlenir. Veri sorumlusu Nosetonose'dur.</p>
 
-<h2>1. Toplanan Veriler</h2>
-<p>Sniff, kullanıcı hesabı veya oturum açma gerektirmez. Uygulama aşağıdaki verileri işler:</p>
+<h2>1. İşlenen Veriler ve Amaçları</h2>
 <ul>
-  <li><strong>Parfüm karışım verileri:</strong> Oluşturduğunuz nota ve damla bilgileri yalnızca cihazınızda (AsyncStorage) saklanır.</li>
-  <li><strong>AI analiz istekleri:</strong> Karışım bilgileriniz analiz için sunucumuza gönderilir, ancak kalıcı olarak saklanmaz.</li>
-  <li><strong>E-bülten kaydı:</strong> Yalnızca siz kayıt olursanız e-posta adresiniz ve seçtiğiniz ilgi alanları işlenir.</li>
+  <li><strong>Hesap bilgileri (isteğe bağlı):</strong> Hesap oluşturursanız e-posta adresiniz, adınız ve şifreniz (yalnızca geri döndürülemez özet/hash olarak) saklanır. Amaç: giriş, reçete senkronu, aboneliğin korunması ve analiz raporlarında adınızla hitap edilmesi.</li>
+  <li><strong>Reçeteler:</strong> Reçeteleriniz cihazınızda saklanır. Giriş yaptıysanız cihazlar arası senkron için sunucumuzda da saklanır.</li>
+  <li><strong>AI analiz ve sohbet istekleri:</strong> Reçete içeriğiniz, sorduğunuz sorular ve adınız (yalnızca ilk ad) analiz için sunucumuza ve yapay zekâ sağlayıcımız OpenAI'a iletilir. Sunucu kayıtlarında reçete içeriği tutulmaz; yalnızca süre, sonuç ve hata gibi teknik ölçümler tutulur.</li>
+  <li><strong>Kullanım sayaçları:</strong> Paket haklarınızın (aylık reçete, AI sorusu, WhatsApp danışmanlığı) takibi için hesabınıza veya cihaz kurulumunuza ait anonimleştirilmiş bir kimlikle aylık sayaçlar tutulur.</li>
+  <li><strong>Abonelik:</strong> Satın alma işlemleri Apple tarafından yapılır; ödeme bilgilerinize erişmeyiz. Abonelik durumunuz RevenueCat aracılığıyla doğrulanır. Hesabınızla giriş yaptıysanız e-posta adresiniz RevenueCat'e iletilir; aldığınız paket, abonelik durumu ve bitiş tarihi e-posta adresinizle birlikte sunucumuzda saklanır. Amaç: abonelerin yönetimi ve destek. Hesabınızı sildiğinizde bu kayıt da silinir.</li>
+  <li><strong>E-bülten (isteğe bağlı):</strong> Açık rızanızla e-posta adresiniz, seçtiğiniz ilgi alanları ve kayıt/rıza tarihi saklanır. Amaç: bülten gönderimi.</li>
+  <li><strong>Temel Parfümörlük Belgesi:</strong> 12 modülü tamamladığınızda adınız-soyadınız, e-posta adresiniz, (varsa) telefonunuz, tamamlama tarihiniz ve final puanınız Nosetonose'a iletilir. Amaç: belgenin hazırlanıp size gönderilmesi.</li>
+  <li><strong>Şifre sıfırlama:</strong> Talep ettiğinizde e-posta adresinize tek kullanımlık kod gönderilir.</li>
+  <li><strong>WhatsApp ve e-posta:</strong> "Parfümöre Sor", sipariş veya paylaşım seçeneklerini kullandığınızda mesaj, cihazınızdaki WhatsApp veya e-posta uygulamasıyla sizin onayınızla gönderilir.</li>
 </ul>
 
-<h2>2. Veri Paylaşımı</h2>
-<p>Kişisel verileriniz üçüncü taraflarla paylaşılmaz, satılmaz veya kiralanmaz. AI analizi için verileriniz OpenAI API üzerinden işlenir; OpenAI'ın gizlilik politikası ayrıca geçerlidir.</p>
+<h2>2. Aktarım</h2>
+<p>Verileriniz satılmaz ve reklam amacıyla paylaşılmaz. Hizmetin sunulması için yalnızca şu hizmet sağlayıcılara aktarılır: OpenAI (yapay zekâ analizi), RevenueCat (abonelik doğrulama), Apple (satın alma), Google (e-posta gönderimi) ve Hetzner (Almanya'daki sunucu barındırma). Bu sağlayıcıların bazıları yurt dışında bulunmaktadır.</p>
 
-<h2>3. Veri Saklama</h2>
-<p>Karışımlarınız ve tercihleriniz yalnızca cihazınızda saklanır. Uygulamayı sildiğinizde bu veriler de silinir. Sunucu tarafında kalıcı kullanıcı verisi saklanmaz.</p>
+<h2>3. Saklama Süresi</h2>
+<p>Hesap ve reçete verileri hesabınız açık olduğu sürece saklanır. Bülten kaydı, aboneliğinizi iptal edene kadar; belge talebi kayıtları belge işlemleri için gerekli süre boyunca saklanır.</p>
 
-<h2>4. Çerezler ve İzleme</h2>
-<p>Sniff herhangi bir çerez, analitik aracı veya reklam izleme teknolojisi kullanmaz. Kullanıcı takibi (tracking) yapılmaz.</p>
+<h2>4. Haklarınız ve Hesap Silme</h2>
+<p>KVKK'nın 11. maddesi kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme ve rızanızı geri çekme haklarına sahipsiniz. Hesabınızı uygulama içinden (Hesabım → Hesabı Sil) silebilirsiniz; bu işlem hesap, reçete, kullanım ve hesabınıza bağlı belge talebi verilerinizi siler. Bülten aboneliğinizin silinmesi için aşağıdaki e-posta adresine yazabilirsiniz.</p>
 
-<h2>5. Çocukların Gizliliği</h2>
+<h2>5. Çerezler ve İzleme</h2>
+<p>Nose çerez, reklam izleme veya üçüncü taraf analitik aracı kullanmaz. Kullanıcı takibi (tracking) yapılmaz.</p>
+
+<h2>6. Çocukların Gizliliği</h2>
 <p>Uygulama 13 yaş altı çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
 
-<h2>6. Değişiklikler</h2>
+<h2>7. Değişiklikler</h2>
 <p>Bu politika güncellenebilir. Güncellemeler bu sayfada yayınlanır.</p>
 
 <div class="divider"></div>
 
-<h1>Sniff — Privacy Policy</h1>
-<p class="date">Last updated: June 25, 2025</p>
+<h1>Nose — Privacy Policy</h1>
+<p class="date">Last updated: November 22, 2026</p>
 
-<p>Sniff ("App") is a mobile application that helps you create and analyze perfume blends and take perfumery training. We respect your privacy.</p>
+<p>Nose ("App") is a mobile application that helps you create your own perfume recipes, get AI-assisted analysis and learn perfumery. Nose is a Nosetonose brand. Your personal data is processed under Turkish Personal Data Protection Law No. 6698 (KVKK) and, where applicable, the EU General Data Protection Regulation (GDPR). The data controller is Nosetonose.</p>
 
-<h2>1. Data Collected</h2>
-<p>Sniff does not require a user account or login. The app processes the following data:</p>
+<h2>1. Data We Process and Why</h2>
 <ul>
-  <li><strong>Perfume blend data:</strong> Notes and drop information you create are stored only on your device (AsyncStorage).</li>
-  <li><strong>AI analysis requests:</strong> Your blend information is sent to our server for analysis but is not stored permanently.</li>
-  <li><strong>Newsletter signup:</strong> Your email address and selected interests are processed only if you sign up.</li>
+  <li><strong>Account (optional):</strong> If you create an account, your email address, name and password (stored only as an irreversible hash) are kept, to provide sign-in, recipe sync, subscription continuity and to address you by name in analysis reports.</li>
+  <li><strong>Recipes:</strong> Stored on your device. If you are signed in, they are also stored on our server to sync between devices.</li>
+  <li><strong>AI analysis and chat requests:</strong> Your recipe content, your questions and your first name are sent to our server and to our AI provider OpenAI for analysis. Server logs do not contain recipe content; only technical metrics such as duration, outcome and errors are kept.</li>
+  <li><strong>Usage counters:</strong> To track plan allowances (monthly recipes, AI questions, WhatsApp consulting), monthly counters are kept under your account or an anonymised identifier of your app installation.</li>
+  <li><strong>Subscriptions:</strong> Purchases are processed by Apple; we have no access to your payment details. Your subscription status is verified through RevenueCat. If you are signed in, your email address is shared with RevenueCat, and your plan, subscription status and expiry date are stored on our server together with your email address, to manage subscribers and provide support. This record is deleted when you delete your account.</li>
+  <li><strong>Newsletter (optional):</strong> With your explicit consent, your email address, selected interests and signup/consent date are stored to send the newsletter.</li>
+  <li><strong>Basic Perfumery Certificate:</strong> When you complete all 12 modules, your full name, email address, phone number (if provided), completion date and final score are sent to Nosetonose to prepare and send your certificate.</li>
+  <li><strong>Password reset:</strong> When requested, a one-time code is sent to your email address.</li>
+  <li><strong>WhatsApp and email:</strong> When you use "Ask a Perfumer", ordering or sharing, the message is sent with your approval through the WhatsApp or email app on your device.</li>
 </ul>
 
-<h2>2. Data Sharing</h2>
-<p>Your personal data is not shared with, sold to, or rented to third parties. For AI analysis, your data is processed through the OpenAI API; OpenAI's privacy policy also applies.</p>
+<h2>2. Sharing</h2>
+<p>Your data is not sold or shared for advertising. It is shared only with service providers needed to run the service: OpenAI (AI analysis), RevenueCat (subscription verification), Apple (purchases), Google (email delivery) and Hetzner (server hosting in Germany). Some of these providers are located outside Türkiye.</p>
 
-<h2>3. Data Storage</h2>
-<p>Your blends and preferences are stored only on your device. Deleting the app removes this data. No persistent user data is stored on the server side.</p>
+<h2>3. Retention</h2>
+<p>Account and recipe data are kept while your account is active. Newsletter data is kept until you unsubscribe; certificate request records are kept as long as needed to process the certificate.</p>
 
-<h2>4. Cookies and Tracking</h2>
-<p>Sniff does not use any cookies, analytics tools, or advertising tracking technologies. No user tracking is performed.</p>
+<h2>4. Your Rights and Account Deletion</h2>
+<p>You have the right to access your data, request correction or deletion, and withdraw consent. You can delete your account in the app (My Account → Delete Account); this deletes your account, recipe and usage data and any certificate request linked to your account. To delete your newsletter subscription, email us at the address below.</p>
 
-<h2>5. Children's Privacy</h2>
+<h2>5. Cookies and Tracking</h2>
+<p>Nose does not use cookies, advertising tracking or third-party analytics tools. No user tracking is performed.</p>
+
+<h2>6. Children's Privacy</h2>
 <p>The app is not intended for children under 13 and does not knowingly collect data from children.</p>
 
-<h2>6. Changes</h2>
+<h2>7. Changes</h2>
 <p>This policy may be updated. Updates will be published on this page.</p>
 
 <div class="divider"></div>
 
 <div class="contact">
   <strong>İletişim / Contact:</strong><br>
-  E-posta: info@nosetonose.net<br>
+  E-posta / Email: info@nosetonose.net<br>
   WhatsApp: +90 530 833 02 98
 </div>
 
